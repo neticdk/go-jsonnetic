@@ -17,5 +17,5 @@ permissions:
 jobs:
   release:
     name: Release
-    uses: neticdk/shared-github-actions/.github/workflows/go-cd.yaml@main
+    uses: neticdk/shared-github-actions/.github/workflows/go-cd.yaml@5c48953698055eada448c61adcb76f66b1549668 # main
     secrets: inherit
